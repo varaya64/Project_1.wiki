@@ -1,6 +1,9 @@
 # Welcome to the Oddisey Radio wiki!
 
-![RM](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.amazon.es%2FReproductor-m%25C3%25BAsica-Reproducir-medios-audio%2Fdp%2FB07M89J4XR&psig=AOvVaw3aVQEbMkuoFZzbRYH9_7JU&ust=1604187003061000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPiS77i83ewCFQAAAAAdAAAAABAD)
+![RM](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.freepik.es%2Fvector-premium%2Freproductor-musica-pulso_3828393.htm&psig=AOvVaw0EJi7THDYBDROK8mzPMXle&ust=1604187300234000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMCvgca93ewCFQAAAAAdAAAAABAD)
 
 ### About this project:
-Oddisey Radio consiste en una aplicación de escritorio para la reproducción musical. 
+
+Odissey Radio es una aplicación para visualizar metadata y reproducir canciones. Es una aplicación de escritorio
+que consume un dataset de canciones.
+***
